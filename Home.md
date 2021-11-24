@@ -50,7 +50,7 @@ To log a warning into a file and/or the console write:
 ```javascript
 const LogEater = require('logeater');
 
-LogEater.warning('My error message!');
+LogEater.warning('My warning message!');
 ```
 
 ---
@@ -62,7 +62,7 @@ To log a warning into a file and/or the console write:
 ```javascript
 const LogEater = require('logeater');
 
-LogEater.debug('My error message!');
+LogEater.debug('My debug message!');
 ```
 
 ---
